@@ -45,7 +45,7 @@ npx playwright install chromium
 ```
 
 ```bash
-curl -X POST http://localhost:3000/scrape \
+curl -X POST http://localhost:3000/get \
   -H "Content-Type: application/json" \
   -d '{"subreddit": "python"}'
 
